@@ -1,0 +1,25 @@
+{
+  "question": "What is the average buy price of products sold by Min Lin Diecast?",
+  "timestamp": "2026-05-18T22:51:01.452050",
+  "retries": 0,
+  "steps": [
+    {
+      "name": "sql_generation",
+      "method": "groq",
+      "sql": "SELECT AVG(\"buyPrice\") \nFROM products \nWHERE \"productVendor\" = 'Min Lin Diecast';"
+    }
+  ],
+  "timing_sql_gen_ms": 974,
+  "columns": [
+    "avg"
+  ],
+  "rows_count": 1,
+  "result": [
+    [
+      "58.4612500000000000"
+    ]
+  ],
+  "status": "success",
+  "sql": "SELECT AVG(\"buyPrice\") \nFROM products \nWHERE \"productVendor\" = 'Min Lin Diecast';",
+  "timing_ms": 991
+}

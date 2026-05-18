@@ -1,0 +1,11 @@
+psycopg2-binary
+python-docx
+matplotlib
+pandas
+groq
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+requests
+PyMuPDF

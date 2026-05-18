@@ -1,0 +1,452 @@
+[
+  {
+    "question": "List all products",
+    "status": "success",
+    "sql": "SELECT * FROM products;",
+    "rows": 110,
+    "timing_ms": 34,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get all customers",
+    "status": "success",
+    "sql": "SELECT * FROM customers;",
+    "rows": 122,
+    "timing_ms": 22,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Show all orders",
+    "status": "success",
+    "sql": "SELECT * FROM orders;",
+    "rows": 326,
+    "timing_ms": 14,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "List all employees",
+    "status": "success",
+    "sql": "SELECT * FROM employees;",
+    "rows": 23,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get all offices",
+    "status": "success",
+    "sql": "SELECT * FROM offices;",
+    "rows": 7,
+    "timing_ms": 10,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Show all product lines",
+    "status": "success",
+    "sql": "SELECT * FROM productlines;",
+    "rows": 7,
+    "timing_ms": 14,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "List all payments",
+    "status": "success",
+    "sql": "SELECT * FROM payments;",
+    "rows": 273,
+    "timing_ms": 29,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get product names and prices",
+    "status": "success",
+    "sql": "SELECT \"productName\", \"buyPrice\", \"MSRP\" FROM products;",
+    "rows": 110,
+    "timing_ms": 32,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get customer names and cities",
+    "status": "success",
+    "sql": "SELECT \"customerName\", \"city\" FROM customers;",
+    "rows": 122,
+    "timing_ms": 35,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "List employee first and last names",
+    "status": "success",
+    "sql": "SELECT \"firstName\", \"lastName\" FROM employees;",
+    "rows": 23,
+    "timing_ms": 36,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get all order dates",
+    "status": "success",
+    "sql": "SELECT \"orderNumber\", \"orderDate\", \"requiredDate\", \"shippedDate\" FROM orders;",
+    "rows": 326,
+    "timing_ms": 22,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Show product vendor list",
+    "status": "success",
+    "sql": "SELECT DISTINCT \"productVendor\" FROM products ORDER BY \"productVendor\";",
+    "rows": 13,
+    "timing_ms": 27,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get all product codes",
+    "status": "success",
+    "sql": "SELECT \"productCode\", \"productName\" FROM products;",
+    "rows": 110,
+    "timing_ms": 23,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "List all countries from offices",
+    "status": "success",
+    "sql": "SELECT DISTINCT country FROM offices ORDER BY country;",
+    "rows": 5,
+    "timing_ms": 26,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Show all order statuses",
+    "status": "success",
+    "sql": "SELECT DISTINCT status FROM orders ORDER BY status;",
+    "rows": 6,
+    "timing_ms": 11,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get all payment amounts",
+    "status": "success",
+    "sql": "SELECT \"checkNumber\", \"customerNumber\", \"paymentDate\", amount FROM payments ORDER BY amount DESC;",
+    "rows": 273,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "List all job titles",
+    "status": "success",
+    "sql": "SELECT DISTINCT \"jobTitle\" FROM employees ORDER BY \"jobTitle\";",
+    "rows": 7,
+    "timing_ms": 17,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get customer phone numbers",
+    "status": "success",
+    "sql": "SELECT \"customerName\", phone FROM customers ORDER BY \"customerName\";",
+    "rows": 122,
+    "timing_ms": 36,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Show product MSRP values",
+    "status": "success",
+    "sql": "SELECT \"productName\", \"productLine\", \"MSRP\" FROM products ORDER BY \"MSRP\" DESC;",
+    "rows": 110,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "List order numbers",
+    "status": "success",
+    "sql": "SELECT \"orderNumber\" FROM orders ORDER BY \"orderNumber\";",
+    "rows": 326,
+    "timing_ms": 28,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get orders with customer names",
+    "status": "success",
+    "sql": "SELECT o.\"orderNumber\", o.\"orderDate\", o.\"status\", c.\"customerName\" FROM orders o JOIN customers c ON o.\"customerNumber\" = c.\"customerNumber\" ORDER BY o.\"orderDate\" DESC;",
+    "rows": 326,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get employees with office city",
+    "status": "success",
+    "sql": "SELECT e.\"firstName\", e.\"lastName\", e.\"jobTitle\", o.city AS \"officeCity\" FROM employees e JOIN offices o ON e.\"officeCode\" = o.\"officeCode\" ORDER BY o.city, e.\"lastName\";",
+    "rows": 23,
+    "timing_ms": 17,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get payments with customer names",
+    "status": "success",
+    "sql": "SELECT p.\"checkNumber\", p.\"paymentDate\", p.amount, c.\"customerName\" FROM payments p JOIN customers c ON p.\"customerNumber\" = c.\"customerNumber\" ORDER BY p.\"paymentDate\" DESC;",
+    "rows": 273,
+    "timing_ms": 47,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get order details with product names",
+    "status": "success",
+    "sql": "SELECT od.\"orderNumber\", p.\"productName\", od.\"quantityOrdered\", od.\"priceEach\" FROM orderdetails od JOIN products p ON od.\"productCode\" = p.\"productCode\" ORDER BY od.\"orderNumber\", p.\"productName\";",
+    "rows": 2996,
+    "timing_ms": 53,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get products with product line description",
+    "status": "success",
+    "sql": "SELECT p.\"productName\", p.\"productLine\", pl.\"textDescription\" AS \"lineDescription\" FROM products p JOIN productlines pl ON p.\"productLine\" = pl.\"productLine\" ORDER BY p.\"productLine\", p.\"productName\";",
+    "rows": 110,
+    "timing_ms": 26,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get customers with sales rep names",
+    "status": "success",
+    "sql": "SELECT c.\"customerName\", e.\"firstName\" || ' ' || e.\"lastName\" AS \"salesRepName\" FROM customers c JOIN employees e ON c.\"salesRepEmployeeNumber\" = e.\"employeeNumber\" ORDER BY e.\"lastName\", c.\"customerName\";",
+    "rows": 100,
+    "timing_ms": 34,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get orders with customer city",
+    "status": "success",
+    "sql": "SELECT o.\"orderNumber\", o.\"orderDate\", o.\"status\", c.\"customerName\", c.city AS \"customerCity\" FROM orders o JOIN customers c ON o.\"customerNumber\" = c.\"customerNumber\" ORDER BY c.city, o.\"orderDate\" DESC;",
+    "rows": 326,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get employees and their manager",
+    "status": "success",
+    "sql": "SELECT e.\"firstName\" || ' ' || e.\"lastName\" AS employee, m.\"firstName\" || ' ' || m.\"lastName\" AS manager FROM employees e JOIN employees m ON e.\"reportsTo\" = m.\"employeeNumber\" ORDER BY m.\"lastName\", e.\"lastName\";",
+    "rows": 22,
+    "timing_ms": 13,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get orderdetails with product vendor",
+    "status": "success",
+    "sql": "SELECT od.\"orderNumber\", p.\"productName\", p.\"productVendor\", od.\"quantityOrdered\" FROM orderdetails od JOIN products p ON od.\"productCode\" = p.\"productCode\" ORDER BY p.\"productVendor\", od.\"orderNumber\";",
+    "rows": 2996,
+    "timing_ms": 49,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Get payments with customer country",
+    "status": "success",
+    "sql": "SELECT p.\"checkNumber\", p.\"paymentDate\", p.amount, c.\"customerName\", c.country AS \"customerCountry\" FROM payments p JOIN customers c ON p.\"customerNumber\" = c.\"customerNumber\" ORDER BY c.country, p.\"paymentDate\" DESC;",
+    "rows": 273,
+    "timing_ms": 26,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Count customers per country",
+    "status": "success",
+    "sql": "SELECT country, COUNT(*) AS \"customerCount\" FROM customers GROUP BY country ORDER BY \"customerCount\" DESC;",
+    "rows": 28,
+    "timing_ms": 28,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Total payments per customer",
+    "status": "success",
+    "sql": "SELECT c.\"customerName\", SUM(p.amount) AS \"totalPaid\" FROM payments p JOIN customers c ON p.\"customerNumber\" = c.\"customerNumber\" GROUP BY c.\"customerNumber\", c.\"customerName\" ORDER BY \"totalPaid\" DESC;",
+    "rows": 98,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Number of orders per status",
+    "status": "success",
+    "sql": "SELECT status, COUNT(*) AS \"orderCount\" FROM orders GROUP BY status ORDER BY \"orderCount\" DESC;",
+    "rows": 6,
+    "timing_ms": 12,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Products per product line",
+    "status": "success",
+    "sql": "SELECT \"productLine\", COUNT(*) AS \"productCount\" FROM products GROUP BY \"productLine\" ORDER BY \"productCount\" DESC;",
+    "rows": 7,
+    "timing_ms": 26,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Employees per office",
+    "status": "success",
+    "sql": "SELECT o.city AS \"officeCity\", o.country, COUNT(e.\"employeeNumber\") AS \"employeeCount\" FROM offices o JOIN employees e ON o.\"officeCode\" = e.\"officeCode\" GROUP BY o.\"officeCode\", o.city, o.country ORDER BY \"employeeCount\" DESC;",
+    "rows": 7,
+    "timing_ms": 12,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Total stock per product vendor",
+    "status": "success",
+    "sql": "SELECT \"productVendor\", SUM(\"quantityInStock\") AS \"totalStock\" FROM products GROUP BY \"productVendor\" ORDER BY \"totalStock\" DESC;",
+    "rows": 13,
+    "timing_ms": 18,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Average buy price per product line",
+    "status": "success",
+    "sql": "SELECT \"productLine\", ROUND(AVG(\"buyPrice\")::NUMERIC, 2) AS \"avgBuyPrice\" FROM products GROUP BY \"productLine\" ORDER BY \"avgBuyPrice\" DESC;",
+    "rows": 7,
+    "timing_ms": 11,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Orders per customer",
+    "status": "success",
+    "sql": "SELECT c.\"customerName\", COUNT(o.\"orderNumber\") AS \"orderCount\" FROM customers c JOIN orders o ON c.\"customerNumber\" = o.\"customerNumber\" GROUP BY c.\"customerNumber\", c.\"customerName\" ORDER BY \"orderCount\" DESC;",
+    "rows": 98,
+    "timing_ms": 21,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Max MSRP per product line",
+    "status": "success",
+    "sql": "SELECT \"productLine\", MAX(\"MSRP\") AS \"maxMSRP\" FROM products GROUP BY \"productLine\" ORDER BY \"maxMSRP\" DESC;",
+    "rows": 7,
+    "timing_ms": 10,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Min buy price per vendor",
+    "status": "success",
+    "sql": "SELECT \"productVendor\", MIN(\"buyPrice\") AS \"minBuyPrice\" FROM products GROUP BY \"productVendor\" ORDER BY \"minBuyPrice\" ASC;",
+    "rows": 13,
+    "timing_ms": 25,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Total number of customers",
+    "status": "success",
+    "sql": "SELECT COUNT(*) AS \"totalCustomers\" FROM customers;",
+    "rows": 1,
+    "timing_ms": 32,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Total number of products",
+    "status": "success",
+    "sql": "SELECT COUNT(*) AS \"totalProducts\" FROM products;",
+    "rows": 1,
+    "timing_ms": 18,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Total revenue from payments",
+    "status": "success",
+    "sql": "SELECT SUM(amount) AS \"totalRevenue\" FROM payments;",
+    "rows": 1,
+    "timing_ms": 15,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Average product price",
+    "status": "success",
+    "sql": "SELECT ROUND(AVG(\"buyPrice\")::NUMERIC, 2) AS \"avgBuyPrice\", ROUND(AVG(\"MSRP\")::NUMERIC, 2) AS \"avgMSRP\" FROM products;",
+    "rows": 1,
+    "timing_ms": 18,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Max payment amount",
+    "status": "success",
+    "sql": "SELECT MAX(amount) AS \"maxPayment\" FROM payments;",
+    "rows": 1,
+    "timing_ms": 8,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Min payment amount",
+    "status": "success",
+    "sql": "SELECT MIN(amount) AS \"minPayment\" FROM payments;",
+    "rows": 1,
+    "timing_ms": 31,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Count total orders",
+    "status": "success",
+    "sql": "SELECT COUNT(*) AS \"totalOrders\" FROM orders;",
+    "rows": 1,
+    "timing_ms": 29,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Total quantity in stock",
+    "status": "success",
+    "sql": "SELECT SUM(\"quantityInStock\") AS \"totalStock\" FROM products;",
+    "rows": 1,
+    "timing_ms": 10,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Average MSRP",
+    "status": "success",
+    "sql": "SELECT ROUND(AVG(\"MSRP\")::NUMERIC, 2) AS \"avgMSRP\" FROM products;",
+    "rows": 1,
+    "timing_ms": 21,
+    "method": "rule",
+    "retries": 0
+  },
+  {
+    "question": "Number of employees",
+    "status": "success",
+    "sql": "SELECT COUNT(*) AS \"totalEmployees\" FROM employees;",
+    "rows": 1,
+    "timing_ms": 17,
+    "method": "rule",
+    "retries": 0
+  }
+]

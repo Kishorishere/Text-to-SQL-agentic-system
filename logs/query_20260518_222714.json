@@ -1,0 +1,223 @@
+{
+  "question": "Get customer names and cities",
+  "timestamp": "2026-05-18T22:27:14.927632",
+  "retries": 0,
+  "steps": [
+    {
+      "name": "sql_generation",
+      "method": "rule",
+      "sql": "SELECT \"customerName\", \"city\" FROM customers;"
+    }
+  ],
+  "timing_sql_gen_ms": 0,
+  "columns": [
+    "customerName",
+    "city"
+  ],
+  "rows_count": 122,
+  "result": [
+    [
+      "Atelier graphique",
+      "Nantes"
+    ],
+    [
+      "Signal Gift Stores",
+      "Las Vegas"
+    ],
+    [
+      "Australian Collectors, Co.",
+      "Melbourne"
+    ],
+    [
+      "La Rochelle Gifts",
+      "Nantes"
+    ],
+    [
+      "Baane Mini Imports",
+      "Stavern"
+    ],
+    [
+      "Mini Gifts Distributors Ltd.",
+      "San Rafael"
+    ],
+    [
+      "Havel & Zbyszek Co",
+      "Warszawa"
+    ],
+    [
+      "Blauer See Auto, Co.",
+      "Frankfurt"
+    ],
+    [
+      "Mini Wheels Co.",
+      "San Francisco"
+    ],
+    [
+      "Land of Toys Inc.",
+      "NYC"
+    ],
+    [
+      "Euro+ Shopping Channel",
+      "Madrid"
+    ],
+    [
+      "Volvo Model Replicas, Co",
+      "Lule\u00e5"
+    ],
+    [
+      "Danish Wholesale Imports",
+      "Kobenhavn"
+    ],
+    [
+      "Saveley & Henriot, Co.",
+      "Lyon"
+    ],
+    [
+      "Dragon Souveniers, Ltd.",
+      "Singapore"
+    ],
+    [
+      "Muscle Machine Inc",
+      "NYC"
+    ],
+    [
+      "Diecast Classics Inc.",
+      "Allentown"
+    ],
+    [
+      "Technics Stores Inc.",
+      "Burlingame"
+    ],
+    [
+      "Handji Gifts& Co",
+      "Singapore"
+    ],
+    [
+      "Herkku Gifts",
+      "Bergen"
+    ],
+    [
+      "American Souvenirs Inc",
+      "New Haven"
+    ],
+    [
+      "Porto Imports Co.",
+      "Lisboa"
+    ],
+    [
+      "Daedalus Designs Imports",
+      "Lille"
+    ],
+    [
+      "La Corne Dabondance, Co.",
+      "Paris"
+    ],
+    [
+      "Cambridge Collectables Co.",
+      "Cambridge"
+    ],
+    [
+      "Gift Depot Inc.",
+      "Bridgewater"
+    ],
+    [
+      "Osaka Souveniers Co.",
+      "Kita-ku"
+    ],
+    [
+      "Vitachrome Inc.",
+      "NYC"
+    ],
+    [
+      "Toys of Finland, Co.",
+      "Helsinki"
+    ],
+    [
+      "AV Stores, Co.",
+      "Manchester"
+    ],
+    [
+      "Clover Collections, Co.",
+      "Dublin"
+    ],
+    [
+      "Auto-Moto Classics Inc.",
+      "Brickhaven"
+    ],
+    [
+      "UK Collectables, Ltd.",
+      "Liverpool"
+    ],
+    [
+      "Canadian Gift Exchange Network",
+      "Vancouver"
+    ],
+    [
+      "Online Mini Collectables",
+      "Brickhaven"
+    ],
+    [
+      "Toys4GrownUps.com",
+      "Pasadena"
+    ],
+    [
+      "Asian Shopping Network, Co",
+      "Singapore"
+    ],
+    [
+      "Mini Caravy",
+      "Strasbourg"
+    ],
+    [
+      "King Kong Collectables, Co.",
+      "Central Hong Kong"
+    ],
+    [
+      "Enaco Distributors",
+      "Barcelona"
+    ],
+    [
+      "Boards & Toys Co.",
+      "Glendale"
+    ],
+    [
+      "Nat\u00fcrlich Autos",
+      "Cunewalde"
+    ],
+    [
+      "Heintze Collectables",
+      "\u00c5rhus"
+    ],
+    [
+      "Qu\u00e9bec Home Shopping Network",
+      "Montr\u00e9al"
+    ],
+    [
+      "ANG Resellers",
+      "Madrid"
+    ],
+    [
+      "Collectable Mini Designs Co.",
+      "San Diego"
+    ],
+    [
+      "giftsbymail.co.uk",
+      "Cowes"
+    ],
+    [
+      "Alpha Cognac",
+      "Toulouse"
+    ],
+    [
+      "Messner Shopping Network",
+      "Frankfurt"
+    ],
+    [
+      "Amica Models & Co.",
+      "Torino"
+    ]
+  ],
+  "status": "success",
+  "sql": "SELECT \"customerName\", \"city\" FROM customers;",
+  "timing_ms": 35
+}

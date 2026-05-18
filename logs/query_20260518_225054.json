@@ -1,0 +1,376 @@
+{
+  "question": "List customers along with their assigned sales representative",
+  "timestamp": "2026-05-18T22:50:52.662993",
+  "retries": 0,
+  "steps": [
+    {
+      "name": "sql_generation",
+      "method": "groq",
+      "sql": "SELECT \n  c.\"customerName\", \n  c.\"contactLastName\", \n  c.\"contactFirstName\", \n  e.\"lastName\", \n  e.\"firstName\"\nFROM \n  customers c\nJOIN \n  employees e ON c.\"salesRepEmployeeNumber\" = e.\"employeeNumber\";"
+    }
+  ],
+  "timing_sql_gen_ms": 1644,
+  "columns": [
+    "customerName",
+    "contactLastName",
+    "contactFirstName",
+    "lastName",
+    "firstName"
+  ],
+  "rows_count": 100,
+  "result": [
+    [
+      "Atelier graphique",
+      "Schmitt",
+      "Carine ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "Signal Gift Stores",
+      "King",
+      "Jean",
+      "Thompson",
+      "Leslie"
+    ],
+    [
+      "Australian Collectors, Co.",
+      "Ferguson",
+      "Peter",
+      "Fixter",
+      "Andy"
+    ],
+    [
+      "La Rochelle Gifts",
+      "Labrune",
+      "Janine ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "Baane Mini Imports",
+      "Bergulfsen",
+      "Jonas ",
+      "Jones",
+      "Barry"
+    ],
+    [
+      "Mini Gifts Distributors Ltd.",
+      "Nelson",
+      "Susan",
+      "Jennings",
+      "Leslie"
+    ],
+    [
+      "Blauer See Auto, Co.",
+      "Keitel",
+      "Roland",
+      "Jones",
+      "Barry"
+    ],
+    [
+      "Mini Wheels Co.",
+      "Murphy",
+      "Julie",
+      "Jennings",
+      "Leslie"
+    ],
+    [
+      "Land of Toys Inc.",
+      "Lee",
+      "Kwai",
+      "Vanauf",
+      "George"
+    ],
+    [
+      "Euro+ Shopping Channel",
+      "Freyre",
+      "Diego ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "Volvo Model Replicas, Co",
+      "Berglund",
+      "Christina ",
+      "Jones",
+      "Barry"
+    ],
+    [
+      "Danish Wholesale Imports",
+      "Petersen",
+      "Jytte ",
+      "Castillo",
+      "Pamela"
+    ],
+    [
+      "Saveley & Henriot, Co.",
+      "Saveley",
+      "Mary ",
+      "Bondur",
+      "Loui"
+    ],
+    [
+      "Dragon Souveniers, Ltd.",
+      "Natividad",
+      "Eric",
+      "Nishi",
+      "Mami"
+    ],
+    [
+      "Muscle Machine Inc",
+      "Young",
+      "Jeff",
+      "Tseng",
+      "Foon Yue"
+    ],
+    [
+      "Diecast Classics Inc.",
+      "Leong",
+      "Kelvin",
+      "Patterson",
+      "Steve"
+    ],
+    [
+      "Technics Stores Inc.",
+      "Hashimoto",
+      "Juri",
+      "Jennings",
+      "Leslie"
+    ],
+    [
+      "Handji Gifts& Co",
+      "Victorino",
+      "Wendy",
+      "Marsh",
+      "Peter"
+    ],
+    [
+      "Herkku Gifts",
+      "Oeztan",
+      "Veysel",
+      "Jones",
+      "Barry"
+    ],
+    [
+      "American Souvenirs Inc",
+      "Franco",
+      "Keith",
+      "Tseng",
+      "Foon Yue"
+    ],
+    [
+      "Daedalus Designs Imports",
+      "Ranc\u00e9",
+      "Martine ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "La Corne Dabondance, Co.",
+      "Bertrand",
+      "Marie",
+      "Bondur",
+      "Loui"
+    ],
+    [
+      "Cambridge Collectables Co.",
+      "Tseng",
+      "Jerry",
+      "Firrelli",
+      "Julie"
+    ],
+    [
+      "Gift Depot Inc.",
+      "King",
+      "Julie",
+      "Vanauf",
+      "George"
+    ],
+    [
+      "Osaka Souveniers Co.",
+      "Kentary",
+      "Mory",
+      "Nishi",
+      "Mami"
+    ],
+    [
+      "Vitachrome Inc.",
+      "Frick",
+      "Michael",
+      "Tseng",
+      "Foon Yue"
+    ],
+    [
+      "Toys of Finland, Co.",
+      "Karttunen",
+      "Matti",
+      "Bott",
+      "Larry"
+    ],
+    [
+      "AV Stores, Co.",
+      "Ashworth",
+      "Rachel",
+      "Bott",
+      "Larry"
+    ],
+    [
+      "Clover Collections, Co.",
+      "Cassidy",
+      "Dean",
+      "Jones",
+      "Barry"
+    ],
+    [
+      "Auto-Moto Classics Inc.",
+      "Taylor",
+      "Leslie",
+      "Patterson",
+      "Steve"
+    ],
+    [
+      "UK Collectables, Ltd.",
+      "Devon",
+      "Elizabeth",
+      "Bott",
+      "Larry"
+    ],
+    [
+      "Canadian Gift Exchange Network",
+      "Tamuri",
+      "Yoshi ",
+      "Vanauf",
+      "George"
+    ],
+    [
+      "Online Mini Collectables",
+      "Barajas",
+      "Miguel",
+      "Firrelli",
+      "Julie"
+    ],
+    [
+      "Toys4GrownUps.com",
+      "Young",
+      "Julie",
+      "Thompson",
+      "Leslie"
+    ],
+    [
+      "Mini Caravy",
+      "Citeaux",
+      "Fr\u00e9d\u00e9rique ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "King Kong Collectables, Co.",
+      "Gao",
+      "Mike",
+      "Nishi",
+      "Mami"
+    ],
+    [
+      "Enaco Distributors",
+      "Saavedra",
+      "Eduardo ",
+      "Gerard",
+      "Martin"
+    ],
+    [
+      "Boards & Toys Co.",
+      "Young",
+      "Mary",
+      "Thompson",
+      "Leslie"
+    ],
+    [
+      "Heintze Collectables",
+      "Ibsen",
+      "Palle",
+      "Castillo",
+      "Pamela"
+    ],
+    [
+      "Qu\u00e9bec Home Shopping Network",
+      "Fresni\u00e8re",
+      "Jean ",
+      "Tseng",
+      "Foon Yue"
+    ],
+    [
+      "Collectable Mini Designs Co.",
+      "Thompson",
+      "Valarie",
+      "Thompson",
+      "Leslie"
+    ],
+    [
+      "giftsbymail.co.uk",
+      "Bennett",
+      "Helen ",
+      "Bott",
+      "Larry"
+    ],
+    [
+      "Alpha Cognac",
+      "Roulet",
+      "Annette ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "Amica Models & Co.",
+      "Accorti",
+      "Paolo ",
+      "Castillo",
+      "Pamela"
+    ],
+    [
+      "Lyon Souveniers",
+      "Da Silva",
+      "Daniel",
+      "Bondur",
+      "Loui"
+    ],
+    [
+      "Auto Associ\u00e9s & Cie.",
+      "Tonini",
+      "Daniel ",
+      "Hernandez",
+      "Gerard"
+    ],
+    [
+      "Toms Spezialit\u00e4ten, Ltd",
+      "Pfalzheim",
+      "Henriette ",
+      "Jones",
+      "Barry"
+    ],
+    [
+      "Royal Canadian Collectables, Ltd.",
+      "Lincoln",
+      "Elizabeth ",
+      "Vanauf",
+      "George"
+    ],
+    [
+      "Anna's Decorations, Ltd",
+      "O'Hara",
+      "Anna",
+      "Fixter",
+      "Andy"
+    ],
+    [
+      "Rovelli Gifts",
+      "Rovelli",
+      "Giovanni ",
+      "Castillo",
+      "Pamela"
+    ]
+  ],
+  "status": "success",
+  "sql": "SELECT \n  c.\"customerName\", \n  c.\"contactLastName\", \n  c.\"contactFirstName\", \n  e.\"lastName\", \n  e.\"firstName\"\nFROM \n  customers c\nJOIN \n  employees e ON c.\"salesRepEmployeeNumber\" = e.\"employeeNumber\";",
+  "timing_ms": 1685
+}

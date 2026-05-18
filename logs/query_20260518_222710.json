@@ -1,0 +1,376 @@
+{
+  "question": "Get orders with customer city",
+  "timestamp": "2026-05-18T22:27:10.921975",
+  "retries": 0,
+  "steps": [
+    {
+      "name": "sql_generation",
+      "method": "rule",
+      "sql": "SELECT o.\"orderNumber\", o.\"orderDate\", o.\"status\", c.\"customerName\", c.city AS \"customerCity\" FROM orders o JOIN customers c ON o.\"customerNumber\" = c.\"customerNumber\" ORDER BY c.city, o.\"orderDate\" DESC;"
+    }
+  ],
+  "timing_sql_gen_ms": 0,
+  "columns": [
+    "orderNumber",
+    "orderDate",
+    "status",
+    "customerName",
+    "customerCity"
+  ],
+  "rows_count": 326,
+  "result": [
+    [
+      10422,
+      "2005-05-30",
+      "In Process",
+      "Diecast Classics Inc.",
+      "Allentown"
+    ],
+    [
+      10318,
+      "2004-11-02",
+      "Shipped",
+      "Diecast Classics Inc.",
+      "Allentown"
+    ],
+    [
+      10281,
+      "2004-08-19",
+      "Shipped",
+      "Diecast Classics Inc.",
+      "Allentown"
+    ],
+    [
+      10272,
+      "2004-07-20",
+      "Shipped",
+      "Diecast Classics Inc.",
+      "Allentown"
+    ],
+    [
+      10314,
+      "2004-10-22",
+      "Shipped",
+      "Heintze Collectables",
+      "\u00c5rhus"
+    ],
+    [
+      10161,
+      "2003-10-17",
+      "Shipped",
+      "Heintze Collectables",
+      "\u00c5rhus"
+    ],
+    [
+      10410,
+      "2005-04-29",
+      "Shipped",
+      "GiftsForHim.com",
+      "Auckland"
+    ],
+    [
+      10399,
+      "2005-04-01",
+      "Shipped",
+      "Kelly's Gift Shop",
+      "Auckland"
+    ],
+    [
+      10360,
+      "2004-12-16",
+      "Shipped",
+      "Kelly's Gift Shop",
+      "Auckland"
+    ],
+    [
+      10260,
+      "2004-06-16",
+      "Cancelled",
+      "GiftsForHim.com",
+      "Auckland"
+    ],
+    [
+      10202,
+      "2003-12-02",
+      "Shipped",
+      "GiftsForHim.com",
+      "Auckland"
+    ],
+    [
+      10179,
+      "2003-11-11",
+      "Cancelled",
+      "Kelly's Gift Shop",
+      "Auckland"
+    ],
+    [
+      10138,
+      "2003-07-07",
+      "Shipped",
+      "Kelly's Gift Shop",
+      "Auckland"
+    ],
+    [
+      10404,
+      "2005-04-08",
+      "Shipped",
+      "Down Under Souveniers, Inc",
+      "Auckland  "
+    ],
+    [
+      10393,
+      "2005-03-11",
+      "Shipped",
+      "Down Under Souveniers, Inc",
+      "Auckland  "
+    ],
+    [
+      10354,
+      "2004-12-04",
+      "Shipped",
+      "Down Under Souveniers, Inc",
+      "Auckland  "
+    ],
+    [
+      10254,
+      "2004-06-03",
+      "Shipped",
+      "Down Under Souveniers, Inc",
+      "Auckland  "
+    ],
+    [
+      10132,
+      "2003-06-25",
+      "Shipped",
+      "Down Under Souveniers, Inc",
+      "Auckland  "
+    ],
+    [
+      10340,
+      "2004-11-24",
+      "Shipped",
+      "Enaco Distributors",
+      "Barcelona"
+    ],
+    [
+      10197,
+      "2003-11-26",
+      "Shipped",
+      "Enaco Distributors",
+      "Barcelona"
+    ],
+    [
+      10118,
+      "2003-04-21",
+      "Shipped",
+      "Enaco Distributors",
+      "Barcelona"
+    ],
+    [
+      10328,
+      "2004-11-12",
+      "Shipped",
+      "Rovelli Gifts",
+      "Bergamo"
+    ],
+    [
+      10173,
+      "2003-11-05",
+      "Shipped",
+      "Rovelli Gifts",
+      "Bergamo"
+    ],
+    [
+      10106,
+      "2003-02-17",
+      "Shipped",
+      "Rovelli Gifts",
+      "Bergamo"
+    ],
+    [
+      10289,
+      "2004-09-03",
+      "Shipped",
+      "Herkku Gifts",
+      "Bergen"
+    ],
+    [
+      10188,
+      "2003-11-18",
+      "Shipped",
+      "Herkku Gifts",
+      "Bergen"
+    ],
+    [
+      10181,
+      "2003-11-12",
+      "Shipped",
+      "Herkku Gifts",
+      "Bergen"
+    ],
+    [
+      10414,
+      "2005-05-06",
+      "On Hold",
+      "Gifts4AllAges.com",
+      "Boston"
+    ],
+    [
+      10295,
+      "2004-09-10",
+      "Shipped",
+      "Gifts4AllAges.com",
+      "Boston"
+    ],
+    [
+      10264,
+      "2004-06-30",
+      "Shipped",
+      "Gifts4AllAges.com",
+      "Boston"
+    ],
+    [
+      10243,
+      "2004-04-26",
+      "Shipped",
+      "Diecast Collectables",
+      "Boston"
+    ],
+    [
+      10207,
+      "2003-12-09",
+      "Shipped",
+      "Diecast Collectables",
+      "Boston"
+    ],
+    [
+      10389,
+      "2005-03-03",
+      "Shipped",
+      "Scandinavian Gift Ideas",
+      "Br\u00e4cke"
+    ],
+    [
+      10291,
+      "2004-09-08",
+      "Shipped",
+      "Scandinavian Gift Ideas",
+      "Br\u00e4cke"
+    ],
+    [
+      10167,
+      "2003-10-23",
+      "Cancelled",
+      "Scandinavian Gift Ideas",
+      "Br\u00e4cke"
+    ],
+    [
+      10369,
+      "2005-01-20",
+      "Shipped",
+      "Collectables For Less Inc.",
+      "Brickhaven"
+    ],
+    [
+      10352,
+      "2004-12-03",
+      "Shipped",
+      "Auto-Moto Classics Inc.",
+      "Brickhaven"
+    ],
+    [
+      10294,
+      "2004-09-10",
+      "Shipped",
+      "Online Mini Collectables",
+      "Brickhaven"
+    ],
+    [
+      10290,
+      "2004-09-07",
+      "Shipped",
+      "Auto-Moto Classics Inc.",
+      "Brickhaven"
+    ],
+    [
+      10276,
+      "2004-08-02",
+      "Shipped",
+      "Online Mini Collectables",
+      "Brickhaven"
+    ],
+    [
+      10274,
+      "2004-07-21",
+      "Shipped",
+      "Collectables For Less Inc.",
+      "Brickhaven"
+    ],
+    [
+      10147,
+      "2003-09-05",
+      "Shipped",
+      "Collectables For Less Inc.",
+      "Brickhaven"
+    ],
+    [
+      10130,
+      "2003-06-16",
+      "Shipped",
+      "Auto-Moto Classics Inc.",
+      "Brickhaven"
+    ],
+    [
+      10413,
+      "2005-05-05",
+      "Shipped",
+      "Gift Depot Inc.",
+      "Bridgewater"
+    ],
+    [
+      10263,
+      "2004-06-28",
+      "Shipped",
+      "Gift Depot Inc.",
+      "Bridgewater"
+    ],
+    [
+      10172,
+      "2003-11-05",
+      "Shipped",
+      "Gift Depot Inc.",
+      "Bridgewater"
+    ],
+    [
+      10219,
+      "2004-02-10",
+      "Shipped",
+      "Signal Collectibles Ltd.",
+      "Brisbane"
+    ],
+    [
+      10149,
+      "2003-09-12",
+      "Shipped",
+      "Signal Collectibles Ltd.",
+      "Brisbane"
+    ],
+    [
+      10423,
+      "2005-05-30",
+      "In Process",
+      "Petit Auto",
+      "Bruxelles"
+    ],
+    [
+      10273,
+      "2004-07-21",
+      "Shipped",
+      "Petit Auto",
+      "Bruxelles"
+    ]
+  ],
+  "status": "success",
+  "sql": "SELECT o.\"orderNumber\", o.\"orderDate\", o.\"status\", c.\"customerName\", c.city AS \"customerCity\" FROM orders o JOIN customers c ON o.\"customerNumber\" = c.\"customerNumber\" ORDER BY c.city, o.\"orderDate\" DESC;",
+  "timing_ms": 43
+}

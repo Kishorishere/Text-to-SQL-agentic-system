@@ -1,0 +1,33 @@
+{
+  "question": "Get the employee who manages the most people",
+  "timestamp": "2026-05-18T22:51:02.444535",
+  "retries": 0,
+  "steps": [
+    {
+      "name": "sql_generation",
+      "method": "groq",
+      "sql": "SELECT \"employeeNumber\", \"lastName\", \"firstName\", \"reportsTo\", COUNT(\"reportsTo\") as count\nFROM employees\nGROUP BY \"employeeNumber\", \"lastName\", \"firstName\", \"reportsTo\"\nORDER BY count DESC\nLIMIT 1;"
+    }
+  ],
+  "timing_sql_gen_ms": 923,
+  "columns": [
+    "employeeNumber",
+    "lastName",
+    "firstName",
+    "reportsTo",
+    "count"
+  ],
+  "rows_count": 1,
+  "result": [
+    [
+      1102,
+      "Bondur",
+      "Gerard",
+      1056,
+      1
+    ]
+  ],
+  "status": "success",
+  "sql": "SELECT \"employeeNumber\", \"lastName\", \"firstName\", \"reportsTo\", COUNT(\"reportsTo\") as count\nFROM employees\nGROUP BY \"employeeNumber\", \"lastName\", \"firstName\", \"reportsTo\"\nORDER BY count DESC\nLIMIT 1;",
+  "timing_ms": 958
+}

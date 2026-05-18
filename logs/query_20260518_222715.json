@@ -1,0 +1,25 @@
+{
+  "question": "Number of employees",
+  "timestamp": "2026-05-18T22:27:15.975937",
+  "retries": 0,
+  "steps": [
+    {
+      "name": "sql_generation",
+      "method": "rule",
+      "sql": "SELECT COUNT(*) AS \"totalEmployees\" FROM employees;"
+    }
+  ],
+  "timing_sql_gen_ms": 0,
+  "columns": [
+    "totalEmployees"
+  ],
+  "rows_count": 1,
+  "result": [
+    [
+      23
+    ]
+  ],
+  "status": "success",
+  "sql": "SELECT COUNT(*) AS \"totalEmployees\" FROM employees;",
+  "timing_ms": 17
+}
